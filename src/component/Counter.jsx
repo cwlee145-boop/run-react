@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react'
 const Counter = () => {
   // logic
   // let num = 0;
-  const [ num, setNum ] = useState(0)
+  const [ num, setNum ] = useState(0)  //첫번째는 변수, 두번째는 함수
   const handleIncrease = () => {
     // num += 1; // num = num + 1
     setNum(num + 1)

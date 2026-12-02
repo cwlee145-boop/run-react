@@ -1,12 +1,30 @@
-.game-card {
+/*.game-card {
   border: 1px solid #000;
   margin: 80px;
   padding: 12px 24px;
   background-color: aqua;
   display: inline-block;
 }
+*/
 
 .greet {
   border: 1px solid #000;
   background-color: greenyellow;
+}
+
+/* 등급: 실버, 골드, 다이어몬드, 챌린저*/
+.tier-gold {
+  background-color: gold;
+}
+
+.tier-silver {
+  background-color: silver;
+}
+
+.tier-diamond {
+  background-color: #bbe3ff;
+}
+
+.tier-challenger {
+  background-color: plum;
 }

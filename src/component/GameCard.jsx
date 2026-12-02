@@ -1,9 +1,11 @@
 import React from 'react'
 
-const GameCard = () => {
+const GameCard = ({ playerName="플레이어", level, tierName, tier = "", onDuo}) => {
   // logic
-  const username = "LCW"
-
+  const classData = `game-card tier-${tier}`;
+  const handleClick = () => {
+    onDuo(playerName, tierName)
+  }
   /**
    * 코드 컨벤션
    * my data
@@ -13,10 +15,11 @@ const GameCard = () => {
    */
   // view
   return (
-    <div className='game-card'>
-      <h2>{username}</h2>
-      <p>Lv.3</p>
-      <p>✨스타 등급</p>
+    <div className={classData}>
+      <h2>{playerName}</h2>
+      <p>Lv.{level}</p>
+      <p>{tierName}등급</p>
+      <button type='button' onClick={handleClick}>듀오 신청</button>
     </div>
   )
 }
